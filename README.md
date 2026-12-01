@@ -1,2 +1,15 @@
-# student-record-management
-A simple student record management system using python
+# Student Record Management System
+
+## Project Description
+A simple Python application to manage student records.
+
+## Features
+- Add Students
+- View Students
+- Exit
+
+## Technology
+Python
+
+## Developer
+Jayanthi Kodela
